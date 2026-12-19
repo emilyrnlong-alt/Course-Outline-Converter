@@ -1,0 +1,165 @@
+/* colors all pass contrast checks on white */
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  line-height: 1.5;
+  color: #1a1a1a;
+}
+
+main {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+section {
+  margin-top: 1.5rem;
+  padding: 1rem 1.5rem;
+  border: 1px solid #c8c8c8;
+  border-radius: 8px;
+}
+
+form,
+fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 40rem;
+  border: none;
+  padding: 0;
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  padding: 0.4rem;
+}
+
+button {
+  border: 2px solid #0b57d0;
+  border-radius: 6px;
+  background: #0b57d0;
+  color: white;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: white;
+  color: #0b57d0;
+}
+
+button.link {
+  border: none;
+  background: none;
+  color: #0b57d0;
+  text-decoration: underline;
+  padding: 0;
+}
+
+:focus-visible {
+  outline: 3px solid #0b57d0;
+}
+
+.help {
+  color: #4a4a4a;
+}
+
+.error {
+  color: #b3261e;
+  font-weight: bold;
+}
+
+.privacy {
+  background: #f4f6fa;
+  padding: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.big {
+  font-size: 1.25rem;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th,
+td {
+  padding: 0.4rem;
+  border-bottom: 1px solid #c8c8c8;
+  text-align: left;
+  vertical-align: top;
+}
+
+.small {
+  width: 4.5rem;
+}
+
+.chart {
+  height: 300px;
+}
+
+/* flags: a circle icon plus text */
+.flags {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  min-width: 12rem;
+}
+
+.flags .icon {
+  display: inline-block;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-right: 0.3rem;
+  border-radius: 50%;
+  color: white;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: bold;
+  line-height: 1.1rem;
+}
+
+.warning {
+  color: #8a1c12;
+}
+
+.warning .icon {
+  background: #b3261e;
+}
+
+.info {
+  color: #0b3d91;
+}
+
+.info .icon {
+  background: #0b57d0;
+}
+
+/* hidden on screen, still read by screen readers */
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+form button {
+  align-self: flex-start;
+}
+
+td input:not(.small) {
+  width: 9rem;
+}
