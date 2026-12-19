@@ -1,8 +1,5 @@
 import type { Assessment } from "./schema";
 
-// Dates are "YYYY-MM-DD" strings. I do the math in UTC so timezones can't
-// move a deadline by a day. These strings also sort right, so < and > work.
-
 export type Term = {
   startDate: string;
   readingWeekStart: string | null;

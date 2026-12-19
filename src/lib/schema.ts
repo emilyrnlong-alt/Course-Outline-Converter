@@ -1,13 +1,13 @@
 import { z } from "zod";
 import { isValidDate } from "./dates";
 
-// Rules for every row (the prompt, my labels and the app all use these):
-// - Not in the outline = null. Never guess.
-// - "TBD" = dueDate null, dueWeek null, dateText "TBD".
-// - "Week 5" with no date = dueWeek 5, dueDate null.
-// - Date range like "March 15-19" = the last day.
+// Rules for every row:
+// - Not in the outline = null
+// - "TBD" = dueDate null, dueWeek null, dateText "TBD"
+// - "Week 5" with no date = dueWeek 5, dueDate null
+// - Date range like "March 15-19" = the last day
 // - "Best 4 of 5 quizzes, 20%" = 5 quiz rows, each weightPercent 5 (20 / 4)
-//   and countBest 4. The total only counts the best 4.
+//   and countBest 4. The total only counts the best 4
 
 export const TYPES = ["assignment", "quiz", "midterm", "final", "project", "lab", "participation", "other"] as const;
 
@@ -27,8 +27,7 @@ export type Row = z.infer<typeof RowSchema>;
 // A row in the app also has the course code (the user types it, not the AI)
 export type Assessment = Row & { course: string };
 
-// The shape Gemini has to answer in. Gemini only supports simple JSON schemas,
-// so nullable fields are written as ["string", "null"].
+// nullable fields are written as ["string", "null"].
 export const geminiSchema = {
   type: "object",
   properties: {
