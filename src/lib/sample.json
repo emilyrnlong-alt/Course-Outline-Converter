@@ -1,0 +1,109 @@
+{
+  "course": "PSYC 1010",
+  "term": {
+    "startDate": "2027-01-11",
+    "readingWeekStart": "2027-02-15"
+  },
+  "assessments": [
+    {
+      "title": "Quiz 1",
+      "type": "quiz",
+      "dueDate": null,
+      "dueWeek": 2,
+      "dateText": "Quiz 1 opens in Week 2",
+      "weightPercent": 5,
+      "countBest": 4,
+      "notes": "Best 4 of 5 quizzes count."
+    },
+    {
+      "title": "Quiz 2",
+      "type": "quiz",
+      "dueDate": null,
+      "dueWeek": 4,
+      "dateText": "Quiz 2 in Week 4",
+      "weightPercent": 5,
+      "countBest": 4,
+      "notes": "Best 4 of 5 quizzes count."
+    },
+    {
+      "title": "Quiz 3",
+      "type": "quiz",
+      "dueDate": "2027-02-26",
+      "dueWeek": null,
+      "dateText": "Quiz 3 closes on Friday, February 26",
+      "weightPercent": 5,
+      "countBest": 4,
+      "notes": "Best 4 of 5 quizzes count."
+    },
+    {
+      "title": "Quiz 4",
+      "type": "quiz",
+      "dueDate": null,
+      "dueWeek": 9,
+      "dateText": "Quiz 4 is in Week 9",
+      "weightPercent": 5,
+      "countBest": 4,
+      "notes": "Best 4 of 5 quizzes count."
+    },
+    {
+      "title": "Quiz 5",
+      "type": "quiz",
+      "dueDate": "2027-03-26",
+      "dueWeek": null,
+      "dateText": "Quiz 5 is due March 26",
+      "weightPercent": 5,
+      "countBest": 4,
+      "notes": "Best 4 of 5 quizzes count."
+    },
+    {
+      "title": "Literature review",
+      "type": "assignment",
+      "dueDate": "2027-02-10",
+      "dueWeek": null,
+      "dateText": "Wednesday, February 10 at 11:59 pm",
+      "weightPercent": 15,
+      "countBest": null,
+      "notes": "Late work loses 5% per day."
+    },
+    {
+      "title": "Midterm exam",
+      "type": "midterm",
+      "dueDate": null,
+      "dueWeek": 5,
+      "dateText": "Week 5, in class",
+      "weightPercent": 25,
+      "countBest": null,
+      "notes": "Covers Units 1-4."
+    },
+    {
+      "title": "Group project presentation",
+      "type": "project",
+      "dueDate": "2027-03-19",
+      "dueWeek": null,
+      "dateText": "March 15-19 (in tutorial)",
+      "weightPercent": 15,
+      "countBest": null,
+      "notes": "Presentation schedule posted in Week 6."
+    },
+    {
+      "title": "Research participation",
+      "type": "participation",
+      "dueDate": null,
+      "dueWeek": null,
+      "dateText": "ongoing",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": "Credits tracked throughout the term."
+    },
+    {
+      "title": "Final exam",
+      "type": "final",
+      "dueDate": null,
+      "dueWeek": null,
+      "dateText": "TBD",
+      "weightPercent": 20,
+      "countBest": null,
+      "notes": "Cumulative. Set by the Registrar for the April exam period."
+    }
+  ]
+}
