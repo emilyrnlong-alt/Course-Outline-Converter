@@ -55,12 +55,14 @@ async function main() {
         : (await extractText(await getDocumentProxy(new Uint8Array(fs.readFileSync(path + ".pdf"))), { mergePages: true })).text;
       console.log("Asking Gemini about " + name);
       const result = await askGemini(text, version);
-      if (result.status === 429) {
-        console.log("Out of quota, try later.");
+      // a failed call (busy server, quota) shouldn't count as "found nothing"
+      if (!result.rows) {
+        console.log(`${name} failed: ${result.error} Nothing was scored. Run the same command again later.`);
         process.exit(1);
       }
-      answer = result.rows ?? [];
-      if (result.rows) fs.writeFileSync(cache, JSON.stringify(answer, null, 2));
+      answer = result.rows;
+      fs.writeFileSync(cache, JSON.stringify(answer, null, 2));
+
       await new Promise((r) => setTimeout(r, 6000)); // stay under the per-minute limit
     }
 
