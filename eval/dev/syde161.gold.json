@@ -1,0 +1,164 @@
+{
+  "assessments": [
+    {
+      "title": "Quiz 1",
+      "type": "quiz",
+      "dueDate": "2026-10-19",
+      "dueWeek": null,
+      "dateText": "Oct 19",
+      "weightPercent": 5.5,
+      "countBest": null,
+      "notes": "In person, paper."
+    },
+    {
+      "title": "Quiz 2",
+      "type": "quiz",
+      "dueDate": "2026-11-09",
+      "dueWeek": null,
+      "dateText": "Nov 9",
+      "weightPercent": 5.5,
+      "countBest": null,
+      "notes": "In person, paper."
+    },
+    {
+      "title": "Quiz 3",
+      "type": "quiz",
+      "dueDate": "2026-11-23",
+      "dueWeek": null,
+      "dateText": "Nov 23",
+      "weightPercent": 5.5,
+      "countBest": null,
+      "notes": "In person, paper."
+    },
+    {
+      "title": "Quiz 4",
+      "type": "quiz",
+      "dueDate": "2026-12-07",
+      "dueWeek": null,
+      "dateText": "Dec 7",
+      "weightPercent": 8.5,
+      "countBest": null,
+      "notes": "Online."
+    },
+    {
+      "title": "ITP survey due",
+      "type": "other",
+      "dueDate": "2026-09-21",
+      "dueWeek": null,
+      "dateText": "Sept 21, 11:59 pm - individual",
+      "weightPercent": 2,
+      "countBest": null,
+      "notes": ""
+    },
+    {
+      "title": "Affinity map - graded team assignment",
+      "type": "assignment",
+      "dueDate": "2026-09-28",
+      "dueWeek": null,
+      "dateText": "draft due in tutorial AND final due Sept 28 11:59 pm",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": "Grade is 40% draft, 60% final."
+    },
+    {
+      "title": "Completed observation templates (individual) due in tutorial, and team contribution to class journey map",
+      "type": "assignment",
+      "dueDate": "2026-10-05",
+      "dueWeek": null,
+      "dateText": "draft due in tutorial AND final due Oct 5 11:59 pm",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": "Grade is 40% draft, 60% final."
+    },
+    {
+      "title": "Interest holders - Persona/archetype, data analysis for design draft due in tutorial",
+      "type": "assignment",
+      "dueDate": "2026-10-19",
+      "dueWeek": null,
+      "dateText": "draft due in tutorial, completed data analysis due Oct 19 11:59 pm",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": "Grade is 40% draft, 60% final."
+    },
+    {
+      "title": "Causal loops",
+      "type": "assignment",
+      "dueDate": "2026-10-26",
+      "dueWeek": null,
+      "dateText": "draft due in tutorial, completed due Oct 26 11:59 pm",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": "Grade is 40% draft, 60% final."
+    },
+    {
+      "title": "Design challenge \"how might we...\" and scenario",
+      "type": "assignment",
+      "dueDate": "2026-11-04",
+      "dueWeek": null,
+      "dateText": "draft due in tutorial and final due Nov 4 11:59 pm",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": "Class plan says Nov 2; grading table says Nov 4."
+    },
+    {
+      "title": "Principles mapping to design challenge data insights",
+      "type": "assignment",
+      "dueDate": "2026-11-13",
+      "dueWeek": null,
+      "dateText": "final due Nov 13th 11:59 pm",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": ""
+    },
+    {
+      "title": "Sketches",
+      "type": "assignment",
+      "dueDate": "2026-11-11",
+      "dueWeek": null,
+      "dateText": "Week 10, Nov 9-11: Sketches due in tutorial",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": "Grading table only says due in tutorial; class plan puts it in Week 10."
+    },
+    {
+      "title": "prototypes x3",
+      "type": "project",
+      "dueDate": "2026-11-23",
+      "dueWeek": null,
+      "dateText": "draft due in tutorial and final due Nov 23 11:59 pm",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": "Grade is 40% draft, 60% final."
+    },
+    {
+      "title": "Requirements mapping",
+      "type": "assignment",
+      "dueDate": "2026-11-28",
+      "dueWeek": null,
+      "dateText": "draft due in tutorial and final Nov 28th 11:59 pm",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": "Grade is 40% draft, 60% final."
+    },
+    {
+      "title": "Design Presentation",
+      "type": "project",
+      "dueDate": "2026-12-02",
+      "dueWeek": null,
+      "dateText": "Nov 30th/Dec 2 joint class",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": ""
+    },
+    {
+      "title": "Design process documentation and design brief",
+      "type": "project",
+      "dueDate": "2026-12-07",
+      "dueWeek": null,
+      "dateText": "Dec 7 11:59 pm",
+      "weightPercent": 18,
+      "countBest": null,
+      "notes": "LEARN upload and MIRO board link."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "assessments": [
+    {
+      "title": "Comprehensive Checks",
+      "type": "quiz",
+      "dueDate": null,
+      "dueWeek": null,
+      "dateText": "conducted on Learn multiple times throughout the term",
+      "weightPercent": 7,
+      "countBest": null,
+      "notes": "Open-book, timed, no collaboration."
+    },
+    {
+      "title": "Participation Activities",
+      "type": "participation",
+      "dueDate": null,
+      "dueWeek": null,
+      "dateText": "Weekly attendance activities starting from week 2",
+      "weightPercent": 7,
+      "countBest": null,
+      "notes": "Unannounced in-class activities, marked for completion. 1 free miss."
+    },
+    {
+      "title": "Labs",
+      "type": "lab",
+      "dueDate": null,
+      "dueWeek": null,
+      "dateText": "weekly Lab time slot",
+      "weightPercent": 16,
+      "countBest": null,
+      "notes": "Graded labs 2 to 9. Labs 0, 1 and 10 are not graded."
+    },
+    {
+      "title": "Midterm Exam",
+      "type": "midterm",
+      "dueDate": "2026-11-02",
+      "dueWeek": null,
+      "dateText": "Monday November 2 at 5:00pm in RCH 101 and RCH 110",
+      "weightPercent": 30,
+      "countBest": null,
+      "notes": ""
+    },
+    {
+      "title": "Final Exam",
+      "type": "final",
+      "dueDate": null,
+      "dueWeek": null,
+      "dateText": "Final Exam - TBD",
+      "weightPercent": 40,
+      "countBest": null,
+      "notes": ""
+    }
+  ]
+}

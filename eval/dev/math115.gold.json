@@ -1,0 +1,44 @@
+{
+  "assessments": [
+    {
+      "title": "Weekly Tutorial Assignments",
+      "type": "assignment",
+      "dueDate": null,
+      "dueWeek": null,
+      "dateText": "Tutorials will begin on September 16",
+      "weightPercent": 10,
+      "countBest": null,
+      "notes": "About 9 equally weighted, done in your tutorial. Lowest one dropped."
+    },
+    {
+      "title": "Python Assignments",
+      "type": "assignment",
+      "dueDate": null,
+      "dueWeek": null,
+      "dateText": "To be determined throughout the term",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": "5 equally weighted, best 4 of 5 count."
+    },
+    {
+      "title": "Midterm",
+      "type": "midterm",
+      "dueDate": "2026-10-26",
+      "dueWeek": null,
+      "dateText": "Monday, October 26 from 8:00pm to 9:30pm",
+      "weightPercent": 30,
+      "countBest": null,
+      "notes": "Grading Scheme 1 weight. Scheme 2 is 25%. Higher scheme counts if exam average is 50% or more."
+    },
+    {
+      "title": "Final Exam",
+      "type": "final",
+      "dueDate": null,
+      "dueWeek": null,
+      "dateText": "scheduled by the Registrar's Office during the examination period from Thursday, December 10, 2025 to Wednesday, December 23, 2025",
+      "weightPercent": 55,
+      "countBest": null,
+      "notes": "Grading Scheme 1 weight. Scheme 2 is 60%. Need 50% exam average to pass."
+    }
+  ]
+}

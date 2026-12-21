@@ -1,0 +1,94 @@
+{
+  "assessments": [
+    {
+      "title": "Unit 1 - Tutorial activity",
+      "type": "assignment",
+      "dueDate": "2026-09-25",
+      "dueWeek": null,
+      "dateText": "September 25th",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": "Tutorial marks only count if quiz and final average is 60% or more."
+    },
+    {
+      "title": "Unit 1 - Quiz",
+      "type": "quiz",
+      "dueDate": "2026-10-02",
+      "dueWeek": null,
+      "dateText": "October 2nd",
+      "weightPercent": 10,
+      "countBest": null,
+      "notes": ""
+    },
+    {
+      "title": "Unit 2 - Tutorial activity",
+      "type": "assignment",
+      "dueDate": "2026-10-23",
+      "dueWeek": null,
+      "dateText": "October 23rd",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": ""
+    },
+    {
+      "title": "Unit 2- Quiz",
+      "type": "quiz",
+      "dueDate": "2026-10-30",
+      "dueWeek": null,
+      "dateText": "October 30th",
+      "weightPercent": 10,
+      "countBest": null,
+      "notes": ""
+    },
+    {
+      "title": "Unit 3 - Tutorial activity",
+      "type": "assignment",
+      "dueDate": "2026-11-13",
+      "dueWeek": null,
+      "dateText": "November 13th",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": ""
+    },
+    {
+      "title": "Unit 3 - Quiz",
+      "type": "quiz",
+      "dueDate": "2026-11-20",
+      "dueWeek": null,
+      "dateText": "November 20th",
+      "weightPercent": 10,
+      "countBest": null,
+      "notes": ""
+    },
+    {
+      "title": "Unit 4 - Tutorial activity",
+      "type": "assignment",
+      "dueDate": "2026-12-04",
+      "dueWeek": null,
+      "dateText": "December 4th",
+      "weightPercent": 5,
+      "countBest": null,
+      "notes": ""
+    },
+    {
+      "title": "Unit 4 - Quiz",
+      "type": "quiz",
+      "dueDate": "2026-12-08",
+      "dueWeek": null,
+      "dateText": "December 8th",
+      "weightPercent": 10,
+      "countBest": null,
+      "notes": ""
+    },
+    {
+      "title": "Final Exam",
+      "type": "final",
+      "dueDate": null,
+      "dueWeek": null,
+      "dateText": "Exam week",
+      "weightPercent": 40,
+      "countBest": null,
+      "notes": "Need 60% average on quizzes and final to unlock tutorial marks."
+    }
+  ]
+}
