@@ -6,7 +6,6 @@ import type { Row } from "../src/lib/schema";
 // Checks how accurate the AI is against my own labels.
 //
 //   npm run eval -- dev v0       (then v1, v2...)
-//   npm run eval -- heldout v1   (only once, with the final prompt)
 //
 // Each outline goes in eval/dev or eval/heldout as name.pdf (or name.txt), with
 // my labels in name.gold.json: { "assessments": [ ...rows... ] }. Label with the
