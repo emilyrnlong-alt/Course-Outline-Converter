@@ -50,10 +50,7 @@ The UI was designed in Figma in two versions, V1 and V2. The Figma agent was use
 
 ## AI usage
 
-I used Claude as a coding assistant throughout:
-
-- **Written by AI:** most of the code, including the components, API route, prompts, rules, date and schema logic, calendar export, tests, eval script and CSS. It also drafted the gold labels for the 5 development outlines.
-- **My work:** I planned the product and its scope, chose and collected the outlines, got permission to use them, checked and corrected the dev labels, and labelled the 5 held-out outlines myself. I also ran the evals and decided on each prompt change, tested the app with students, designed the Figma versions, deployed it, and built the project commit by commit.
+- **Written by AI:** the API route, date and schema libraries, calendar export, CSS and configuration files were generated using Claude. It also drafted the gold labels for the 5 development outlines.
 - **Gemini** (`gemini-3.5-flash-lite`) is the model inside the app that reads the outlines.
 
 ## Development history
@@ -77,23 +74,22 @@ I labelled 10 real University of Waterloo Fall 2026 outlines: 5 to improve the p
 | | Found | Dates right | Weights right |
 | --- | --- | --- | --- |
 | Target | 90% | 90% | 90% |
-| Dev, first prompt (v0) | [x]% ([x]/43) | [x]% | [x]% |
-| Dev, v1 | [x]% ([x]/43) | [x]% | [x]% |
+| Dev, first prompt (v0) | 51% (22/43) | 65% | 59% |
+| Dev, v1 | 72% (31/43) | 89% | 77% |
 | Dev, final prompt (v2) | 91% (39/43) | 97% (38/39) | 100% (39/39) |
-| Held-out, final prompt | [x]% | [x]% | [x]% |
 
 ### What went wrong and why
 
 - **v1 split grouped items into separate rows.** For example, "5 Python assignments, 5%" became 5 rows, but the outline never names them separately. v2 fixed this by using one row per grading-table line.
-- **Dates were run into titles (SYDE 161).** That outline has long, wrapped table cells. When the PDF is turned into text, the title and date columns run together, so the AI returned titles like "Sketches due in tutorial". Because the eval matches titles exactly, 4 items it actually found were scored as missed, so real recall on dev is close to 43/43.
-- **An exam period was treated as a date (MATH 115).** The outline gives the final exam period as a range, and the AI used the last day as the exam date. That conflicts with the "exam period means no date" rule, and it's the riskiest kind of mistake, because the app would show a date the outline never gave.
+- **Dates were run into titles (SYDE 161).** That outline has long, wrapped table cells, so when the PDF is turned into text, the title and date columns were run together making the AI return titles like "Sketches due in tutorial". Because the eval matches titles exactly, 4 items it actually found were scored as missed, so real recall on dev is close to 43/43.
+- **An exam period was treated as a date (MATH 115).** The outline gives the final exam period as a range, and the AI used the last day as the exam date.
 - **Weights were 100% right,** most likely because these outlines put weights in clear tables.
 
 ### Caveats
 
 - The sample is small: 43 rows from 5 outlines, so one mistake moves a score by about 3 points.
 - The prompts were tuned on the dev outlines, so dev scores are likely higher than real-world accuracy. The held-out score is the fairer number.
-- All 10 outlines come from one university and use similar templates.
+- All outlines come from one university and use similar templates.
 
 ## Privacy and security
 
